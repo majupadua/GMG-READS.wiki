@@ -1,9 +1,9 @@
 ## Desenvolvedoras
 
-* [Gabriella Silveira Braz](https://github.com/gabisbraz) 
+* [Gabriella Silveira Braz]
  
 
-* [Giovana Liao](https://github.com/giovanaliao) 
+* [Giovana Liao]
  
 
 * [Maria Julia Pádua](https://github.com/majupadua) 
