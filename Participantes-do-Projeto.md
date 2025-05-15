@@ -1,12 +1,12 @@
 ## Desenvolvedoras
 
-* [Gabriella Silveira Braz]
+* Gabriella Silveira Braz
  
 
-* [Giovana Liao]
+* Giovana Liao
  
 
-* [Maria Julia Pádua](https://github.com/majupadua) 
+* Maria Julia Pádua
 
 ### Sobre nós
 
