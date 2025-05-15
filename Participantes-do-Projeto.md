@@ -1,12 +1,12 @@
 ## Desenvolvedoras
 
-* [Gabriella Silveira Braz](https://github.com/gabisbraz) - 10402554
+* [Gabriella Silveira Braz](https://github.com/gabisbraz) 
  
 
-* [Giovana Liao](https://github.com/giovanaliao) - 10402264
+* [Giovana Liao](https://github.com/giovanaliao) 
  
 
-* [Maria Julia Pádua](https://github.com/majupadua) - 10400630
+* [Maria Julia Pádua](https://github.com/majupadua) 
 
 ### Sobre nós
 
